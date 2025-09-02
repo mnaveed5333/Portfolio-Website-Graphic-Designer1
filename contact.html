@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahsan Hammad - Contact</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <a href="https://wa.me/923107928553" target="_blank" id="awhatsapp-btn"><i class="fa-brands fa-whatsapp"></i></a>
+  <!-- Sidebar -->
+  <ul class="sidebar2">
+    <img src="close_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png" alt="Close" width="30px" height="30px" onclick="hidesidebar()">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="service.html">Services</a>
+  </ul>
+
+  <!-- Navbar -->
+  <div id="navbar">
+    <div id="name">
+      <a href="index.html">Ahsan Hammad</a>
+    </div>
+    <div id="list">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="service.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <img src="menu_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png" alt="Menu" onclick="showsidebar()" id="img" width="35px">
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <main>
+    <div class="texp">Contact Me</div>
+    <div id="contact" class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fa-solid fa-house"></i>
+                    <h4>Punjab,Pakistan</h4>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h3><a href="tel:+923107928553">+92 310 7928553</a></h3>
+                        <h5>Mon to Fri 9am to 6 pm</h5>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <h3><a href="https://wa.me/923107928553" target="_blank" id="whatsapp-btn">+92 310 7928553</h3>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <a href="mailto:ahsanhammad9898@gmail.com">ahsanhammad9898@gmail.com</a>
+                        <h3>Send Your Query Anytime</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <input type="text" id="contact-name" placeholder="Enter Name">
+                <small class="error-message" id="error-name"></small>
+                <input type="email" id="contact-email" placeholder="Enter Email">
+                <small class="error-message" id="error-email"></small>
+                <input type="text" id="contact-subject" placeholder="Enter Subject">
+                <small class="error-message" id="error-subject"></small>
+                <textarea id="contact-message" placeholder="Enter Message"></textarea>
+                <small class="error-message" id="error-message"></small>
+                <button id="contact-submit">Send Message</button>
+                <p id="success-msg" class="success-message"></p>
+            </div>
+        </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer">
+      <div class="footer-column">
+        <h3>About Me</h3>
+        <p>Design is my language, creativity my tool. As a graphic designer, I craft visuals that inspire, connect, and communicate. I’d love to bring your story to life with impactful design.</p>
+      </div>
+      <div class="footer-column newsletter">
+        <h3>Newsletter</h3>
+        <p>Stay updated with our latest trends</p>
+        <input type="email" id="newsletter-email" placeholder="Enter email address">
+        <button id="newsletter-submit">&rarr;</button>
+        <p id="newsletter-msg" class="newsletter-msg"></p>
+      </div>
+      <div class="footer-column">
+        <h3>Follow Me</h3>
+        <p>Let us be social</p>
+        <div class="social-icons">
+          <a href="https://web.facebook.com/?_rdc=1&_rdr#"><i class="fab fa-facebook"></i></a>
+          <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+          <a href="https://behnace.com"><i class="fab fa-behance"></i></a>
+          <a href="https://www.linkedin.com/feed/"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright © 2025 Navity |Made by Apexium|+92 340 5542097|All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
